@@ -2,6 +2,8 @@
 
 See what someone could find in your file before you send it to them.
 
+**[Open the page](https://poornimaav.github.io/check-before-you-send/)**. There is nothing to install, and your file is never uploaded.
+
 Drop in a Word, Excel, PowerPoint, PDF or CSV file. The page lists what is hidden inside it, in plain words, and tells you how to remove it.
 
 ![The page listing hidden sheets, hidden columns and far-away data found in a price list](screenshot.jpg)
@@ -12,11 +14,12 @@ In one major UK Ministry of Defence data breach, the cause was [an emailed sprea
 
 ## Use it
 
-1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Open `index.html` in your browser.
-3. Drop a file on the page.
+1. [Open the page](https://poornimaav.github.io/check-before-you-send/).
+2. Drop a file on it.
 
-There is nothing to install. To try it out, use the files in [`samples`](samples).
+To keep your own copy, download this repository (**Code > Download ZIP**), unzip it and open `index.html`. It works without internet.
+
+To try it out, use the files in [`samples`](samples).
 
 ## Your file stays with you
 
