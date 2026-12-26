@@ -46,11 +46,13 @@ The page reads the file inside your browser. A [rule at the top of `index.html`]
 
 ## Tests
 
+[Run the tests in your browser](https://poornimaav.github.io/check-before-you-send/tests/). They take a few seconds and have passed in Chrome and Edge on Windows. Most of the sample files were made with Microsoft Office, some with planted secrets and some clean, to check for both misses and false alarms.
+
+If you change the code, test your own copy. Run this in the project folder (it needs Python), then open <http://localhost:8000/tests/>:
+
 ```bash
 python -m http.server
 ```
-
-Then open <http://localhost:8000/tests/>. Tested in Chrome and Edge on Windows. Most of the sample files were made with Microsoft Office, some with planted secrets and some clean, to check for both misses and false alarms.
 
 ---
 
