@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- This rule makes the browser block every network request from this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Check before you send</title>
+<meta name="description" content="See what someone could find in your Word, Excel, PowerPoint, PDF or CSV file before you send it. Your file never leaves your computer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b3a'/%3E%3Crect x='6' y='8' width='20' height='4' fill='%23fff' opacity='.55'/%3E%3Crect x='6' y='14' width='14' height='5' fill='%23ffd84d'/%3E%3Crect x='6' y='21' width='17' height='4' fill='%23fff' opacity='.55'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Check before you send</h1>
+    <p>Hidden sheets, deleted sentences, speaker notes, text under black boxes. See what the other person could find in your file.</p>
+  </header>
+
+  <label id="drop" for="pick">
+    <input type="file" id="pick" multiple accept=".docx,.docm,.xlsx,.xlsm,.pptx,.pptm,.ppsx,.pdf,.csv,.tsv">
+    <strong>Drop a file here, or choose one</strong>
+    <span>Word, Excel, PowerPoint, PDF or CSV</span>
+  </label>
+  <p class="private">Your file stays on your computer. This page is blocked from sending anything anywhere, and it works offline.</p>
+
+  <section id="results" aria-live="polite" aria-label="Results"></section>
+
+  <footer>
+    <p>This page reports what it finds and never changes your file. It can't see inside pictures, and it can miss things, so for anything sensitive, look through the file yourself too.</p>
+  </footer>
+</main>
+<noscript><p class="private">This page needs JavaScript to read your file.</p></noscript>
+<script src="office.js"></script>
+<script src="csv.js"></script>
+<script src="pdf.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

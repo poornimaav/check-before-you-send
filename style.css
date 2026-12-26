@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light dark;
+  --paper: #f3f5f7; --sheet: #fff; --ink: #1d2b3a; --soft: #566474; --line: #ccd4dc;
+  --marker: #ffe27a; --marker-ink: #1d2b3a; --action: #1f5fa8; --good: #1c6b45;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a21; --sheet: #1c252e; --ink: #e8edf2; --soft: #a3b0bd; --line: #36434f;
+    --marker: #5c4d12; --marker-ink: #fff3c4; --action: #8fbff2; --good: #7fd0a6;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: clamp(1.5rem, 6vw, 4rem) 1.25rem 3rem; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.08; letter-spacing: -.025em; margin: 0 0 .75rem; text-wrap: balance; }
+header p { font-size: 1.125rem; color: var(--soft); max-width: 36rem; margin: 0 0 2rem; }
+
+#drop { display: block; position: relative; padding: 2.75rem 1.25rem; text-align: center; cursor: pointer; background: var(--sheet); border: 2px dashed var(--soft); border-radius: 12px; }
+#drop:hover, #drop.over { border-color: var(--action); border-style: solid; }
+#drop:focus-within { outline: 3px solid var(--action); outline-offset: 3px; }
+#drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#drop strong { display: block; font-size: 1.25rem; color: var(--action); }
+#drop span { color: var(--soft); }
+.private { color: var(--soft); font-size: .9375rem; margin: .875rem 0 0; }
+
+.file { margin-top: 2.5rem; }
+.file > h2 { font-size: 1.5rem; line-height: 1.25; margin: 0; overflow-wrap: anywhere; }
+.name { color: var(--soft); margin: 0 0 .25rem; overflow-wrap: anywhere; }
+.clear > h2 { color: var(--good); }
+.file h3 { font-size: 1rem; color: var(--soft); font-weight: 600; margin: 1.75rem 0 0; }
+.finding { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 1.125rem 1.25rem; margin-top: .875rem; }
+.finding h4 { font-size: 1.125rem; line-height: 1.35; margin: 0 0 .625rem; }
+.finding ul { list-style: none; padding: 0; margin: 0; }
+.finding li { margin: .375rem 0; overflow-wrap: anywhere; }
+.finding mark { background: var(--marker); color: var(--marker-ink); padding: .125em .3em; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.fix { margin: .875rem 0 0; font-size: .9375rem; color: var(--soft); }
+.fix b { color: var(--ink); }
+button { font: inherit; font-size: .9375rem; color: var(--action); background: none; border: 0; padding: .375rem 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+button:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; border-radius: 3px; }
+.note { margin: .875rem 0 0; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .9375rem; }
+footer p { margin: 0; }
